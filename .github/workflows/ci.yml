@@ -27,7 +27,7 @@ jobs:
       - name: Run linter
         run: |
           pip install flake8
-          flake8 .
+          flake8 CICD-EXERCISE
 
       - name: Run unit tests
-        run: pytest
+        run: pytest CICD-EXERCISE
