@@ -1,0 +1,6 @@
+על מנת שהקוד ירוץ צריך להתקין את pandas ו tkinter
+
+import tkinter as tk
+from tkinter import messagebox
+
+import  pandas as pd
