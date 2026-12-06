@@ -1,9 +1,13 @@
 import tkinter as tk
 from tkinter import messagebox
 from main import SalaryCalc
+
+
 class gui:
     def __init__(self):
         pass
+
+    @staticmethod
     def on_calculate():
         try:
             rate = float(entry_rate.get())
@@ -33,6 +37,8 @@ if __name__ == '__main__':
     entry_exp = tk.Entry(root)
     entry_exp.pack()
     tk.Button(root, text="Calculate", command=gui.on_calculate).pack(pady=15)
-    result_label = tk.Label(root, text="", font=("Courier", 10), justify="left")
+    result_label = tk.Label(
+        root, text="", font=("Courier", 10), justify="left"
+    )
     result_label.pack(pady=10)
     root.mainloop()

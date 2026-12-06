@@ -1,5 +1,6 @@
-#pip install pandas השתמשתי בזה
-import  pandas as pd
+# pip install pandas השתמשתי בזה
+import pandas as pd
+
 
 class SalaryCalc:
     def __init__(self, per_hour, expense, monthly_hours):
@@ -22,10 +23,18 @@ class SalaryCalc:
     def create_table(self):
         gross = self._per_hour * self._monthly_hours
         data = {
-            "Component": ["Hourly Rate", "Monthly Hours", "Gross Salary", "Expenses", "Net Salary"],
-            "Value": [self._per_hour, self._monthly_hours, gross, -self._expense, self.calculate_net()]
+            "Component": ["Hourly Rate",
+                          "Monthly Hours",
+                          "Gross Salary",
+                          "Expenses",
+                          "Net Salary"],
+            "Value": [self._per_hour,
+                      self._monthly_hours,
+                      gross, -self._expense,
+                      self.calculate_net()]
         }
         return pd.DataFrame(data)
+
 
 if __name__ == '__main__':
     rate = float(input("hourly rate:"))
